@@ -1,0 +1,7 @@
+# Course image data (large, not ours to redistribute)
+archive/
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
