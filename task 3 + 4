@@ -1,0 +1,12 @@
+(iii) Test an LLM of your choice as an alternative classifier. Select a subset of the right-left, different-year image pairs and ask the LLM whether each pair shows the same individual. To ensure that the comparison is meaningful:
+• Randomly sample a fixed number of pairs, (e.g. preferably at least 20) from each experiment;
+• preserve approximately the same proportion of positive and negative pairs as in the complete dataset;
+• Use exactly the same prompt for every pair;
+• Force a binary ”same”/”different” answer;
+• Do not reveal the identity labels to the LLM.
+
+
+
+(iv) How does the LLM perform in comparison to your initial models?
+
+
